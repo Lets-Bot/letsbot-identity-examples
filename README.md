@@ -54,7 +54,7 @@ Each folder's README lists its commands. Every test asserts that the token verif
 
 ## Links
 
-- Docs: https://letsbot.net/developers/in-app-chat
+- Docs: https://letsbot.net/en/in-app-chat-sdk.html
 - Issues: https://github.com/Lets-Bot/letsbot-identity-examples/issues
 - Contact: support@letsbot.net
 
